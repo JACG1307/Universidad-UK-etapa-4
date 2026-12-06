@@ -1,0 +1,33 @@
+<StackLayout class="p-4">
+  <Label text="4, 5 y 6. Cámara y Compartir Imagen" class="h2 font-weight-bold mb-2"></Label>
+
+  <Button
+    text="Tomar Foto"
+    (tap)="tomarFoto()"
+    class="btn btn-primary mb-2">
+  </Button>
+
+  <Button
+    text="Compartir Foto Tomada"
+    (tap)="compartirFotoTomada()"
+    [isEnabled]="!!fotoTomada"
+    class="btn btn-active mb-2">
+  </Button>
+
+  <Button
+    text="Compartir Imagen de Assets"
+    (tap)="compartirImagenDesdeAssets()"
+    class="btn btn-outline mb-3">
+  </Button>
+
+  <Label [text]="mensajeEstado" textWrap="true" class="mb-2"></Label>
+
+  <!-- Aquí se muestra en pantalla la fotografía tomada con la cámara -->
+  <Image
+    *ngIf="fotoTomada"
+    [src]="fotoTomada"
+    height="260"
+    stretch="aspectFit"
+    class="mt-2">
+  </Image>
+</StackLayout>

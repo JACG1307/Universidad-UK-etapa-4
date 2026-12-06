@@ -1,20 +1,36 @@
 ﻿import { NgModule, NO_ERRORS_SCHEMA } from '@angular/core';
-import { HttpClientModule } from '@angular/common/http';
-import { NativeScriptModule } from '@nativescript/angular';
-import { StoreModule } from '@ngrx/store';
+import { LocationStrategy } from '@angular/common';
+import {
+  NativeScriptModule,
+  NativeScriptFormsModule,
+  NativeScriptRouterModule,
+  NSLocationStrategy,
+  NSRouteReuseStrategy
+} from '@nativescript/angular';
+import { RouteReuseStrategy } from '@angular/router';
 
-import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
-import { appReducer } from './store/app.reducer';
+import { PushToastComponent } from './components/push-toast/push-toast.component';
+import { ShareTextComponent } from './components/share-text/share-text.component';
+import { CameraShareComponent } from './components/camera-share/camera-share.component';
+import { MapsComponent } from './components/maps/maps.component';
 
 @NgModule({
-  bootstrap: [AppComponent],
   imports: [
     NativeScriptModule,
-    HttpClientModule,
-    AppRoutingModule,
-    StoreModule.forRoot({ appState: appReducer }),
+    NativeScriptFormsModule,
+    NativeScriptRouterModule.forRoot([]),
+    AppComponent,
+    PushToastComponent,
+    ShareTextComponent,
+    CameraShareComponent,
+    MapsComponent
   ],
-  schemas: [NO_ERRORS_SCHEMA],
+  providers: [
+    { provide: LocationStrategy, useClass: NSLocationStrategy },
+    { provide: RouteReuseStrategy, useClass: NSRouteReuseStrategy }
+  ],
+  bootstrap: [AppComponent],
+  schemas: [NO_ERRORS_SCHEMA]
 })
 export class AppModule {}

@@ -22,3 +22,13 @@ hooks/
 test-results/
 etapa-2-modulo-2/
 *.log
+node_modules/
+platforms/
+hooks/
+*.hprof
+*.iml
+.idea/
+.gradle/
+local.properties
+*.apk
+*.aab

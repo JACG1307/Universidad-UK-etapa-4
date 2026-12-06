@@ -1,0 +1,19 @@
+<StackLayout class="p-4">
+  <Label text="7 y 8. Google Maps y Marker" class="h2 font-weight-bold mb-2"></Label>
+
+  <Button
+    text="Agregar Otro Marker"
+    (tap)="agregarOtroMarker()"
+    class="btn btn-primary mb-2">
+  </Button>
+
+  <!-- Muestra el mapa de Google Maps -->
+  <MapView
+    height="320"
+    [latitude]="latitud"
+    [longitude]="longitud"
+    [zoom]="zoom"
+    [apiKey]="googleMapsApiKey"
+    (mapReady)="onMapReady($event)">
+  </MapView>
+</StackLayout>

@@ -1,0 +1,15 @@
+<StackLayout class="p-4">
+  <Label text="3. Compartir Texto (Social Share)" class="h2 font-weight-bold mb-2"></Label>
+
+  <TextField
+    [(ngModel)]="textoACompartir"
+    hint="Escribe un texto para compartir..."
+    class="input mb-3">
+  </TextField>
+
+  <Button
+    text="Compartir Texto"
+    (tap)="compartirTexto()"
+    class="btn btn-primary">
+  </Button>
+</StackLayout>

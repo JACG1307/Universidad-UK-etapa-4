@@ -1,0 +1,21 @@
+<StackLayout class="p-4">
+  <Label text="1 y 2. Firebase Push + Toast" class="h2 font-weight-bold mb-2"></Label>
+
+  <Button
+    text="Obtener Token de Firebase"
+    (tap)="obtenerTokenFirebase()"
+    class="btn btn-primary mb-2">
+  </Button>
+
+  <Button
+    text="Simular Toast de Notificación"
+    (tap)="mostrarToast('Notificación entrante de prueba')"
+    class="btn btn-outline mb-3">
+  </Button>
+
+  <Label text="Token de Firebase:" class="font-weight-bold"></Label>
+  <Label [text]="firebaseToken" textWrap="true" class="mb-3"></Label>
+
+  <Label text="Última notificación entrante:" class="font-weight-bold"></Label>
+  <Label [text]="ultimaNotificacion" textWrap="true"></Label>
+</StackLayout>

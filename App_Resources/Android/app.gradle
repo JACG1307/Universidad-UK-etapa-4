@@ -1,4 +1,23 @@
-// You can add your native dependencies here
+// AQUÍ VA LA CONFIGURACIÓN DE ANDROID PARA FIREBASE Y GOOGLE MAPS
+android {
+  defaultConfig {
+    generatedDensities = []
+    multiDexEnabled true
+  }
+  aaptOptions {
+    noCompress "ttf", "otf"
+  }
+}
+
+dependencies {
+  implementation "androidx.multidex:multidex:2.0.1"
+  implementation "com.google.android.gms:play-services-maps:18.2.0"
+  implementation "com.google.firebase:firebase-messaging:23.4.0"
+}
+
+if (file("google-services.json").exists()) {
+  apply plugin: "com.google.gms.google-services"
+}// You can add your native dependencies here
 dependencies {
 //  implementation 'androidx.multidex:multidex:2.0.1'
 }

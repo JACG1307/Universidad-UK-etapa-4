@@ -1,11 +1,11 @@
 <?xml version="1.0"?>
-<testsuite name="Chrome Headless 152.0.0.0 (Windows 10)" package="" timestamp="2026-09-15T05:05:14" id="0" hostname="CW" tests="0" errors="1" failures="0" time="0">
+<testsuite name="Chrome Headless 159.0.0.0 (Windows 10)" package="" timestamp="2026-12-06T01:17:15" id="0" hostname="DU3NDE07" tests="0" errors="1" failures="0" time="0">
   <properties>
-    <property name="browser.fullName" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36"/>
+    <property name="browser.fullName" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"/>
   </properties>
   <system-out>
-    <![CDATA[Chrome Headless 152.0.0.0 (Windows 10) ERROR: 'JIT compilation failed for injectable', class ActionsSubject extends rxjs__WEBPACK_IMPORTED_MODULE_6__.BehaviorSubject { ... }
-,Chrome Headless 152.0.0.0 (Windows 10) ERROR
+    <![CDATA[Chrome Headless 159.0.0.0 (Windows 10) ERROR: 'JIT compilation failed for injectable', class ActionsSubject extends rxjs__WEBPACK_IMPORTED_MODULE_6__.BehaviorSubject { ... }
+,Chrome Headless 159.0.0.0 (Windows 10) ERROR
   An error was thrown in afterAll
   Uncaught Error: The injectable 'ActionsSubject' needs to be compiled using the JIT compiler, but '@angular/compiler' is not available.
   
@@ -25,11 +25,11 @@
       at Module.ɵɵngDeclareFactory (webpack://MiProyecto/./node_modules/@angular/core/fesm2022/core.mjs?:3617:92)
       at <static_initializer> (webpack://MiProyecto/./node_modules/@ngrx/store/fesm2022/ngrx-store.mjs?:287:109)
       at eval (webpack://MiProyecto/./node_modules/@ngrx/store/fesm2022/ngrx-store.mjs?:262:64)
-      at ./node_modules/@ngrx/store/fesm2022/ngrx-store.mjs (C:/Users/Celes/AppData/Local/Temp/_karma_webpack_498193/commons.js:678:1)
-      at __webpack_require__ (C:/Users/Celes/AppData/Local/Temp/_karma_webpack_498193/runtime.js:37:41)
+      at ./node_modules/@ngrx/store/fesm2022/ngrx-store.mjs (C:/Users/jcruz/AppData/Local/Temp/_karma_webpack_308840/commons.js:678:1)
+      at __webpack_require__ (C:/Users/jcruz/AppData/Local/Temp/_karma_webpack_308840/runtime.js:37:41)
       at eval (webpack://MiProyecto/./src/app/store/app.actions.ts?:4:17)
-      at ./src/app/store/app.actions.ts (C:/Users/Celes/AppData/Local/Temp/_karma_webpack_498193/commons.js:528:1)
-      at __webpack_require__ (C:/Users/Celes/AppData/Local/Temp/_karma_webpack_498193/runtime.js:37:41)
+      at ./src/app/store/app.actions.ts (C:/Users/jcruz/AppData/Local/Temp/_karma_webpack_308840/commons.js:528:1)
+      at __webpack_require__ (C:/Users/jcruz/AppData/Local/Temp/_karma_webpack_308840/runtime.js:37:41)
       at eval (webpack://MiProyecto/./src/app/store/app.reducer.spec.ts?:3:23)
 
 ]]>

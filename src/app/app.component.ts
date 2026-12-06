@@ -15,6 +15,11 @@ import { NativeScriptUISideDrawerModule } from 'nativescript-ui-sidedrawer/angul
 import { filter } from 'rxjs/operators';
 import { Application, isAndroid } from '@nativescript/core';
 
+import { PushToastComponent } from './components/push-toast/push-toast.component';
+import { ShareTextComponent } from './components/share-text/share-text.component';
+import { CameraShareComponent } from './components/camera-share/camera-share.component';
+import { MapsComponent } from './components/maps/maps.component';
+
 @Component({
   selector: 'ns-app',
   standalone: true,
@@ -23,6 +28,10 @@ import { Application, isAndroid } from '@nativescript/core';
     NativeScriptCommonModule,
     NativeScriptRouterModule,
     NativeScriptUISideDrawerModule,
+    PushToastComponent,
+    ShareTextComponent,
+    CameraShareComponent,
+    MapsComponent,
   ],
   schemas: [NO_ERRORS_SCHEMA],
   templateUrl: 'app.component.html',
@@ -69,4 +78,3 @@ export class AppComponent implements OnInit {
     }
   }
 }
-

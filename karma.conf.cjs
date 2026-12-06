@@ -1,62 +1,32 @@
-﻿module.exports = function (config) {
+﻿// RUTA: karma.conf.cjs
+module.exports = function (config) {
   config.set({
     basePath: '',
-
     frameworks: ['jasmine'],
-
-    files: [
-      {
-        pattern: 'src/**/*.spec.ts',
-        watched: false,
-      },
-    ],
-
-    preprocessors: {
-      'src/**/*.spec.ts': ['webpack'],
-    },
-
-    webpack: {
-      mode: 'development',
-
-      resolve: {
-        extensions: ['.ts', '.js'],
-      },
-
-      module: {
-        rules: [
-          {
-            test: /\.ts$/,
-            exclude: /node_modules/,
-            use: {
-              loader: 'ts-loader',
-              options: {
-                configFile: 'tsconfig.karma.json',
-              },
-            },
-          },
-        ],
-      },
-    },
-
-    reporters: ['progress', 'junit'],
-
-    junitReporter: {
-      outputDir: 'test-results',
-      outputFile: 'junit.xml',
-      useBrowserName: false,
-    },
-
     plugins: [
       require('karma-jasmine'),
-      require('karma-webpack'),
-      require('karma-chrome-launcher'),
       require('karma-junit-reporter'),
+      require('karma-chrome-launcher')
     ],
-
-    browsers: ['ChromeHeadless'],
-
-    singleRun: true,
-
+    files: [
+      // AQUÍ SE BUSCAN LOS ARCHIVOS DE PRUEBAS UNITARIAS (.spec.ts)
+      'src/app/**/*.spec.ts'
+    ],
+    preprocessors: {},
+    // AGREGAMOS 'junit' PARA QUE GENERE EL ARCHIVO XML
+    reporters: ['progress', 'junit'],
+    // CONFIGURACIÓN DEL REPORTE JUNIT XML
+    junitReporter: {
+      outputDir: 'test-results/junit', // Carpeta donde se creará el XML
+      outputFile: 'junit-report.xml',  // Nombre del archivo XML de salida
+      useBrowserName: false
+    },
+    port: 9876,
+    colors: true,
+    logLevel: config.LOG_INFO,
     autoWatch: false,
-  })
-}
+    browsers: ['ChromeHeadless'],
+    singleRun: true,
+    concurrency: Infinity
+  });
+};

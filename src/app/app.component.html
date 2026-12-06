@@ -92,7 +92,15 @@
     </ScrollView>
   </GridLayout>
 
-  <GridLayout tkMainContent>
-    <page-router-outlet></page-router-outlet>
+  <GridLayout tkMainContent rows="*, auto">
+    <page-router-outlet row="0"></page-router-outlet>
+    <ScrollView row="1" height="460">
+      <StackLayout class="p-2">
+        <app-push-toast></app-push-toast>
+        <app-share-text></app-share-text>
+        <app-camera-share></app-camera-share>
+        <app-maps></app-maps>
+      </StackLayout>
+    </ScrollView>
   </GridLayout>
 </RadSideDrawer>
